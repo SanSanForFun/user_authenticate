@@ -33,6 +33,6 @@ class User(AbstractBaseUser):
     updated_at = models.DateTimeField(auto_now=True, name='Когда обновлен')
 
 
-    model = UserManager()
+    object = UserManager()
     USERNAME_FIELD = 'email'
     REQUIRED_FIELDS = ['first_name']
